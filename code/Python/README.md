@@ -1,3 +1,3 @@
 # Preprocessing Python script
 
-The Python preprocessing code in this directory is from the [SegataLab preprocessing pipeline](https://github.com/SegataLab/preprocessing/tree/master/preprocessing), specifically [`preprocess.new.py`](https://github.com/SegataLab/preprocessing/blob/master/preprocessing/preprocess.new.py).
+The preprocessing code in this directory is from the [SegataLab](https://github.com/SegataLab/) preprocessing pipeline, specifically the Python script called [`preprocess.new.py`](https://github.com/SegataLab/preprocessing/blob/master/preprocessing/preprocess.new.py).
