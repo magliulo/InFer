@@ -1,4 +1,4 @@
-![InFer logo](logo/InFer.jpg)
+![InFer logo](logo/InFer.png)
 
 # InFer
 Repository of Bash, Python, and R scripts used within [InFer project](https://teagasc.ie/food/food-bioscience/research-projects/infer/). This repository contains the analysis code and source data from the paper "*Kefir concepts – in depth characterisation of the core microbiomes and functional potential of milk and water kefir microbiomes*".
