@@ -1,5 +1,7 @@
+![InFer logo](logo/InFer.jpg)
+
 # InFer
-Repository of Bash, Python, and R scripts used within InFer project. This repository contains the analysis code and source data from the paper "*Kefir concepts – in depth characterisation of the core microbiomes and functional potential of milk and water kefir microbiomes*".
+Repository of Bash, Python, and R scripts used within [InFer project](https://teagasc.ie/food/food-bioscience/research-projects/infer/). This repository contains the analysis code and source data from the paper "*Kefir concepts – in depth characterisation of the core microbiomes and functional potential of milk and water kefir microbiomes*".
 
 
 ## 1. Repository contents
@@ -22,7 +24,12 @@ Repository of Bash, Python, and R scripts used within InFer project. This reposi
 
 ### 2.2 Render the report locally
 
-[Download](https://github.com/magliulo/InFer/archive/refs/heads/main.zip) or [clone](https://github.com/magliulo/InFer.git) the repository and preserve its directory structure. Install R **HERE ADD THE VERSION OF R AND REFER TO SESSIONINFO()**, RStudio, Quarto, and the R packages used in the document. In RStudio, open `code/R/SourceData.qmd` and select **Render** to generate the full report. To reproduce a single panel of a figure, run the setup chunks and any earlier chunks it depends on, then run the chunk for that panel.
+[Download](https://github.com/magliulo/InFer/archive/refs/heads/main.zip) or [clone](https://github.com/magliulo/InFer.git) the repository and preserve its directory structure. Install R v4.5.0, RStudio, Quarto, and the R packages used in the document. In RStudio, open `code/R/SourceData.qmd` and select **Render** to generate the full report. To reproduce a single panel of a figure, run the setup chunks and any earlier chunks it depends on, then run the chunk for that panel.
+
+
+### 2.3 R session information
+
+The analyses were run using R 4.5.0 on Windows 11 x64 (build 26100), on the `x86_64-w64-mingw32` platform. See [`SourceData.qmd`](code/R/SourceData.html) for the R session information and package versions.
 
 
 ## License
