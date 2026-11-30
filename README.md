@@ -3,6 +3,12 @@
 # InFer
 Repository of Bash, Python, and R scripts used within [InFer project](https://teagasc.ie/food/food-bioscience/research-projects/infer/). This repository contains the analysis code and source data from the paper "*Kefir concepts – in depth characterisation of the core microbiomes and functional potential of milk and water kefir microbiomes*".
 
+List of authors:
+- Raffaele Magliulo | [ORCID](https://orcid.org/0009-0002-1908-6505)
+- Giulia Bisson     | [ORCID](https://orcid.org/0000-0001-5152-8794)
+- Kate O'Mahony     | [ORCID]()
+- Paul Cotter       | [ORCID](https://orcid.org/0000-0002-5465-9068)
+
 
 ## 1. Repository contents
 
