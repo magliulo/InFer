@@ -1,6 +1,6 @@
 #!/bin/sh
 
-python3 preprocessing_magliulo.py \
+python3 preprocessing.py \
     -s SAMPLE_ID \
     -e .fastq.gz \
     -f _R1 \
