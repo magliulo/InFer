@@ -6,7 +6,7 @@ Repository of Bash, Python, and R scripts used within [InFer project](https://te
 List of authors:
 - Raffaele Magliulo | [ORCID](https://orcid.org/0009-0002-1908-6505)
 - Giulia Bisson     | [ORCID](https://orcid.org/0000-0001-5152-8794)
-- Kate O'Mahony     | [ORCID]()
+- Kate O'Mahony     | [ORCID](https://orcid.org/0009-0008-5160-5399)
 - Paul Cotter       | [ORCID](https://orcid.org/0000-0002-5465-9068)
 
 
